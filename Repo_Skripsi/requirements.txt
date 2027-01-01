@@ -1,0 +1,5 @@
+ultralytics==8.4.158
+torch==2.14.0
+opencv-python==4.13.0
+numpy==2.3.3
+openpyxl
